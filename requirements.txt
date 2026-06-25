@@ -1,0 +1,4 @@
+# requirements.txt
+# List any EXTRA apt packages beyond the Dockerfile defaults.
+# ncurses is already installed (libncurses-dev), so nothing extra needed.
+tmux
